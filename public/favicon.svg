@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECC880"/>
+      <stop offset="50%" stop-color="#C4A15A"/>
+      <stop offset="100%" stop-color="#8C6827"/>
+    </linearGradient>
+    <linearGradient id="cocoaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e3228"/>
+      <stop offset="100%" stop-color="#1e110c"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="26" fill="url(#cocoaGrad)"/>
+  <rect x="5" y="5" width="90" height="90" rx="21" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <text x="50%" y="62%" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="52" font-weight="bold" fill="url(#goldGrad)">M</text>
+</svg>

@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom scrollbars and luxury chocolate aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EFE5;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4A15A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #38231C;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #ECC880 0%, #C4A15A 50%, #9C7830 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #ECC880 0%, #C4A15A 50%, #8C6827 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cocoa-gradient {
+  background: linear-gradient(145deg, #442a22 0%, #2e1a14 50%, #1e110c 100%);
+}
+
+.caramel-glow {
+  box-shadow: 0 10px 30px -5px rgba(215, 194, 164, 0.4);
+}
+
+.gold-glow {
+  box-shadow: 0 10px 30px -5px rgba(196, 161, 90, 0.35);
+}
+
+.luxury-card-border {
+  border: 1px solid rgba(196, 161, 90, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.luxury-card-border:hover {
+  border-color: rgba(196, 161, 90, 0.7);
+  box-shadow: 0 15px 35px -10px rgba(56, 35, 28, 0.15);
+}
